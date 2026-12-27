@@ -343,7 +343,7 @@ export default function App() {
         <div className="max-w-4xl mx-auto px-4 py-8 md:py-14 space-y-9 pb-12">
           <div className="text-center space-y-3">
             <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-cyan-400">
-              Exam Prep Pro
+              Exam Prep Max
             </h1>
             <p className="text-slate-400 text-lg">
               Core Logic Coding Practice — Write the key logic, get instant checks.
